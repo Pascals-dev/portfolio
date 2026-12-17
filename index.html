@@ -1,0 +1,218 @@
+<style>
+.pf2 {
+  --font-titel: 'Avenir Next', Avenir, sans-serif;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #111;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+.pf2 * {
+  box-sizing: border-box;
+}
+.pf2 ::selection {
+  background: #111;
+  color: #39ff14;
+}
+.pf2 .pf2-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  border-bottom: 1px solid #111;
+  padding-bottom: 10px;
+  margin-bottom: 48px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+}
+.pf2 .pf2-header-meta {
+  color: #666;
+}
+.pf2 .pf2-name {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 16ch;
+  border-right: 1px solid #111;
+  animation: pf2-tippen 1.6s steps(16) both, pf2-cursor 1.4s steps(1) infinite;
+}
+@keyframes pf2-tippen {
+  from { width: 0; }
+  to { width: 16ch; }
+}
+@keyframes pf2-cursor {
+  50% { border-color: transparent; }
+}
+.pf2 .pf2-section {
+  margin: 0 0 56px;
+  padding-bottom: 56px;
+  border-bottom: 1px solid #ccc;
+}
+.pf2 .pf2-section:last-of-type {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.pf2 .pf2-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  filter: grayscale(1) contrast(0.85);
+  transition: filter 0.3s;
+}
+.pf2 .pf2-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #999;
+  color: #888;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  opacity: 0.7;
+  transition: opacity 0.3s, color 0.3s, border-color 0.3s;
+}
+.pf2 .pf2-section:hover .pf2-image {
+  filter: none;
+}
+.pf2 .pf2-section:hover .pf2-placeholder {
+  opacity: 1;
+  color: #333;
+  border-color: #333;
+}
+.pf2 .pf2-caption {
+  max-width: 500px;
+  margin: 16px auto 0 0;
+  font-style: italic;
+}
+.pf2 .pf2-title {
+  margin: 0 0 6px;
+  padding: 0;
+  font-family: var(--font-titel);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+.pf2 .pf2-meta {
+  margin: 0 0 12px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+}
+.pf2 .pf2-desc {
+  margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+  color: #222;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphenate-limit-chars: 6 4 4;
+}
+.double-image {
+position:relative;
+}
+.second-image{
+opacity:0;
+transition:opacity 0.5s ease, filter 1s ease;
+position:absolute;
+top:0px;
+filter: blur(6px);
+}
+.double-image:hover .second-image{
+opacity:0.9;
+filter: blur(1px);
+}
+.sidebyside{
+ display:flex;
+flex-direction:row;
+position:relative;
+}
+.sidebyside .wp-video{
+position:absolute;
+right:0;
+top:0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf2 .pf2-name {
+    width: auto;
+    animation: none;
+  }
+}
+</style>
+<div class="pf2" lang="de">
+  <header class="pf2-header"><span class="pf2-name">Pascal Schiffers</span><span class="pf2-header-meta">Ausgewählte Arbeiten, 2023–2026</span></header>
+<p> Kontakt: <a href="mailto:pascals@hgb-leipzig.de">pascals@hgb-leipzig.de</a></p>
+  <!-- BIO -->
+  <section class="pf2-section">
+    <img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/pascal_schiffer_artist.jpg" alt="Portrait Pascal Schiffers">
+    <div class="pf2-caption">
+      <h2 class="pf2-title">Bio</h2>
+      <p class="pf2-desc">Pascal Schiffers ist ein deutscher Künstler. Seine Arbeit bewegt sich zwischen Medienkunst, kritischem Design und digitaler Kultur. Er kommt aus dem UX-Design, einem Feld, das tief in kapitalistischer Logik und Kommodifizierung verwurzelt ist. Die Erfahrung, selbst als Agent des Spätkapitalismus zu arbeiten, prägt seine Auseinandersetzung mit den Mechanismen von Kontrolle, Überwachung und Kommerzialisierung, die digitalen Interaktionen zugrunde liegen. Viele seiner Arbeiten verweisen auf das ethische Vakuum technikorientierter Geschäftsmodelle, in denen Menschen zu ausbeutbaren Ressourcen eines profitorientierten globalen Systems werden.</p>
+    </div>
+  </section>
+  <!-- void loop() -->
+  <section class="pf2-section">
+    <img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/singingBowl2.webp" alt="" width="1920" height="1280" class="alignnone size-full wp-image-6425" />
+    <div class="pf2-caption">
+      <h2 class="pf2-title">void loop()</h2>
+      <p class="pf2-meta">3D-Druck, Naturstein, Mikrocontroller<br>2026</p>
+      <p class="pf2-desc">void loop() ist ein Objekt zwischen Ritual und Apparat. Eine Klangschale ruht auf einem Sockel, verbunden mit einem verborgenen Mechanismus, der sie in regelmäßigen Abständen anschlägt und in Drehung versetzt. Was gemeinhin als kontemplative Geste gilt, übernimmt hier eine Maschine. Klang und Bewegung entstehen ohne menschliche Berührung, ohne Absicht im herkömmlichen Sinn. Die Arbeit reagiert auf eine Praxis der Achtsamkeit, die zunehmend in Effizienz- und Optimierungslogiken eingebunden wird.</p>
+    </div>
+  </section>
+
+  <!-- CHIME -->
+  <section class="pf2-section">
+<div class="double-image">
+<div class="first-image">
+    <img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/pascals_chime_2-scaled.webp" alt="" width="1902" height="2560" class="alignnone size-full wp-image-6497" />
+</div>
+<div class="second-image">
+<img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/pascals_chime.webp" alt="" width="2400" height="1800" class="alignnone size-full wp-image-6498" />
+</div>
+</div>
+    <div class="pf2-caption">
+      <h2 class="pf2-title">CHIME</h2>
+<p class="pf2-meta">PLA, Lüfter, RaspberryPi, Kupferrohr, Kabel, Display <br>2025</p></p>
+      <p class="pf2-desc" lang="en">...Judging by its form and construction, I believe this apparatus is still in development.<br>That said, the essential elements are functional. As you'll see in a moment,<br>these fans can set the pendulum in motion and thereby operate the wind chime autonomously. That means it doesn't need actual wind to produce sound-(unlike a traditional wind chime).<br><br>But the fans do not move the pendulum randomly.<br>Through the interface of the computing unit (on top), it's possible to set coordinates and a specific point in time.<br>I suspect that the processor has access to large archives of wind and weather data-data stretching far back into the past and covering a multitude of locations. This data is then transferred to the fans through an algorithm, simulating the wind speed and direction that were recorded at the selected place and time.<br><br>So thats very fascinating: As long as the data exists, this apparatus is in a way not bound by space or time.<br><br>It's as though it can exist in two times and places at once. Isn't that<br>remarkable?...</p>
+    </div>
+  </section>
+
+  <!-- Project BUST -->
+  <section class="pf2-section">
+    [caption id="attachment_6421" align="alignnone" width="2560"]<img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/Schiffers_Pascal_DoAlgorithmsDreamOfElectricPropaganda2-scaled.jpeg" alt="" width="2560" height="1920" class="size-full wp-image-6421" /> [/caption]
+    <div class="pf2-caption">
+      <h2 class="pf2-title">Project BUST</h2>
+      <p class="pf2-meta">Aluminiumprofile, 3D-Gedruckte Keramik, Smartphone, Video <br>2024</p></p>
+      <p class="pf2-desc">Im Rahmen des Stadtlabors wurde ein Artefakt aus dem Stadthistorischen Museum virtuell ausgegraben – der Scan einer Hitler-Büste, digital geborgen aus dem Archiv und per 3D-Clayprint zurück in die physische Welt geholt. Der Druck bricht bei einem Drittel ab: ein Fragment zwischen Fund und Fabrikation. Eingebettet in ein futuristisches Diorama, entwirft die Arbeit eine nahe Zukunft, in der sich Büsten auf Bestellung drucken lassen und ein Unternehmen den Auftrag routiniert abwickelt – die Verantwortung trägt ohnehin das betriebsinterne Ethik-Komitee.</p>
+    </div>
+  </section>
+
+
+
+  <!-- Roboterhund Sachsen -->
+  <section class="pf2-section">
+
+<div class="sidebyside">
+
+    <img class="pf2-image" src="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/polizeihund_WUFF.jpg" alt="Boston dynamics Roboterhund für garantiert friedliche Polizeieinsätze"  width="500px" class="alignnone size-full wp-image-6426" />
+
+[video width="300" height="533" mp4="https://www.hgb-leipzig.de/klasseblank/wp-content/uploads/2025/11/PolizeihundSachsenFinal.mp4"][/video]
+
+</div>
+      <div class="pf2-caption">
+      <h2 class="pf2-title">Roboterhund SACHSEN</h2>
+      <p class="pf2-meta">5 min 15 s, Videomontage, Screen-Recording im Loop<br>2024</p>
+      <p class="pf2-desc">In sozialen Medien sind die vierbeinigen Roboter vor allem durch Tanzvideos bekannt. Hinter dem bekanntesten Hersteller Boston Dynamics steht jedoch ein Unternehmen, das einst von der DARPA, der Forschungsagentur des US-Militärs, gefördert wurde. Die mechanischen Vierbeiner, jeder so teuer wie ein Sportwagen, stellt die Firma auch für Testläufe zur Grenzpatrouille in Mexiko bereit. Inzwischen wird der vielseitig einsetzbare Roboter Spot außerdem an Polizeipräsidien und private Überwachungsunternehmen in Deutschland verkauft. Auf Grundlage dieser Recherche entstand eine Videoarbeit im Format einer Bildschirmaufnahme.</p>
+    </div>
+  </section>
+</div>
